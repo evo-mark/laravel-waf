@@ -3,6 +3,7 @@
     "description": "WAF controller for a Laravel application",
     "type": "library",
     "require": {
+        "lorisleiva/laravel-actions": "^2.0",
         "spatie/laravel-package-tools": "^1.9"
     },
     "license": "MIT",

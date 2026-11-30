@@ -16,11 +16,11 @@ declare(strict_types=1);
 |
 */
 
-if (PHP_SAPI === 'cli' || defined('LARAVEL_WAF_PREPENDED')) {
+if (PHP_SAPI === 'cli' || defined('LARAVEL_WAF_FOLDER')) {
     return;
 }
 
-define('LARAVEL_WAF_PREPENDED', true);
+define('LARAVEL_WAF_FOLDER', {{ wafFolder }});
 
 $wafBootstrap = dirname(__DIR__) . '/vendor/evo-mark/laravel-waf/lib/bootstrap.php';
 

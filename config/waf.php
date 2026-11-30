@@ -14,6 +14,7 @@ return [
     |
     */
 
+    'base_path' => env('WAF_BASE_PATH', storage_path('app/waf')),
     'mmdb_path' => env('WAF_MMDB_PATH', storage_path('app/waf/countries-ip.mmdb')),
 
 ];
